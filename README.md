@@ -14,7 +14,7 @@
 
 | Project | What it shows |
 |---|---|
-| [ai-helpdesk](https://github.com/thatpratik/ai-helpdesk) | Support emails become classified tickets. The AI resolves what it can from a knowledge base and hands the rest to a human with a summary and a suggested reply. Express, PostgreSQL, pg-boss job queue, Groq LLM, SendGrid, Playwright. |
+| [ai-helpdesk](https://github.com/thatpratik/ai-helpdesk) | Support emails become classified tickets; the AI answers what the FAQ covers and hands the rest to a person. **I measured it:** with 31 test emails, tickets that needed a person but got closed by the AI went from 63% to 11%, and 4 of 4 prompt injections are now blocked. [Case study](https://github.com/thatpratik/ai-helpdesk#case-study-measuring-what-the-ai-actually-does). |
 | [skill-forge](https://github.com/thatpratik/skill-forge) | Installable Claude Code agent skills: one command instead of copying skills into every repo for every teammate. |
 | [system-design](https://github.com/thatpratik/system-design) | A knowledge-graph platform for learning distributed system design, with an AI assistant on Claude Haiku. Next.js, React 19. |
 | [pdf-editor](https://github.com/thatpratik/pdf-editor) | A PDF editor that runs entirely in the browser, so files never leave the user's machine. Built for a small team's daily PDF chores. |
@@ -39,6 +39,15 @@
 ![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=thatpratik&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
+
+## Writing
+
+I write about applied AI and working with coding agents on [LinkedIn](https://www.linkedin.com/in/sharmapratik/recent-activity/all/). Recent posts:
+
+- My helpdesk side project was closing refund requests nobody would see
+- Stop an agent "fixing" the test instead of the code
+- A skill is more than a saved prompt
+- Long-running AI jobs: the waiting is the hard part
 
 ## Elsewhere
 
