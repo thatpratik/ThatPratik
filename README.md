@@ -15,6 +15,7 @@
 | Project | What it shows |
 |---|---|
 | [ai-helpdesk](https://github.com/thatpratik/ai-helpdesk) | Support emails become classified tickets; the AI answers what the FAQ covers and hands the rest to a person. **I measured it:** with 31 test emails, tickets that needed a person but got closed by the AI went from 63% to 11%, and 4 of 4 prompt injections are now blocked. [Case study](https://github.com/thatpratik/ai-helpdesk#case-study-measuring-what-the-ai-actually-does). |
+| [ci-triage-mcp](https://github.com/thatpratik/ci-triage-mcp) | An MCP server in Python that helps an AI agent work out why a CI build failed: GitHub Actions logs trimmed to the error, related issues, suspect commits since the last green run, and runbooks. Each source can fail on its own without breaking the answer; write tools need their own scope and are safe to retry. In progress: milestone 2 of 4. |
 | [skill-forge](https://github.com/thatpratik/skill-forge) | Installable Claude Code agent skills: one command instead of copying skills into every repo for every teammate. |
 | [system-design](https://github.com/thatpratik/system-design) | A knowledge-graph platform for learning distributed system design, with an AI assistant on Claude Haiku. Next.js, React 19. |
 | [pdf-editor](https://github.com/thatpratik/pdf-editor) | A PDF editor that runs entirely in the browser, so files never leave the user's machine. Built for a small team's daily PDF chores. |
