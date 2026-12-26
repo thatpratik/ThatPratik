@@ -35,12 +35,6 @@
 
 </div>
 
-<div align="center">
-
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=thatpratik&theme=tokyo-night&hide_border=true&area=true)
-
-</div>
-
 ## Writing
 
 I write about applied AI and working with coding agents on [LinkedIn](https://www.linkedin.com/in/sharmapratik/recent-activity/all/). Recent posts:
